@@ -1,0 +1,118 @@
+.coding-profiles {
+  padding: 6rem 2rem;
+  background: var(--section-bg);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: 4rem;
+}
+
+/* Grid layout for cards */
+.coding-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  justify-content: center;
+}
+
+/* Card style */
+.coding-card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.coding-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px var(--shadow-color);
+  border-color: var(--accent-color);
+}
+
+/* Icon circle */
+.coding-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1.2rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-primary);
+  color: #fff;
+  font-size: 1.8rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.coding-card:hover .coding-icon {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px var(--accent-color);
+}
+
+/* Title and description */
+.coding-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.coding-description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Icon-specific gradients */
+.coding-card:nth-child(1) .coding-icon {
+  background: var(--gradient-primary);/* CodeChef brownish */
+}
+
+.coding-card:nth-child(2) .coding-icon {
+  background: var(--gradient-primary); /* LeetCode yellow-orange */
+}
+
+.coding-card:nth-child(3) .coding-icon {
+  background: var(--gradient-primary); /* GeeksForGeeks green */
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+  .coding-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .coding-profiles {
+    padding: 4rem 1.5rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .coding-grid {
+    grid-template-columns: 1fr;
+  }
+}
